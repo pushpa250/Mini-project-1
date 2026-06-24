@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #333;
+}
+
+.choices button {
+    padding: 12px 20px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #4facfe;
+    color: white;
+    transition: 0.3s;
+}
+
+.choices button:hover {
+    background: #0077ff;
+    transform: scale(1.05);
+}
+
+.result {
+    margin-top: 20px;
+}
+
+#winner {
+    color: #0077ff;
+}
